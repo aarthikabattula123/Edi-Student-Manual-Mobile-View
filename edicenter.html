@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="edicenter.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="edicenter.js" defer></script>
+</head>
+<body>
+<div class = "top-bar">
+<div class="logo">
+    <img src="https://content3.jdmagicbox.com/v2/comp/secunderabad/j9/040pxx40.xx40.151229153028.v1j9/catalogue/mdn-edify-education-pvt-ltd-ranigunj-secunderabad-secunderabad-schools-mcexzmr2vr.jpg" alt="Logo">
+  </div>
+
+<div class="profile-card">
+  <div class="profile-icon">
+    <i class="fas fa-user-circle"></i>
+  </div>
+</div>
+  <div class="profile-details">
+    <h3>Profile Info</h3>
+    <p><strong>Name:</strong> John Doe</p>
+    <p><strong>Roll No:</strong> 12345</p>
+    <p><strong>Class:</strong> 10th Grade</p>
+    <p><strong>Email:</strong> john@example.com</p>
+
+    <hr>
+    <div class = "stats-card">
+    <h3>Usage Stats</h3>
+    <ul>
+      <li>Resource Hub : <span>25</span></li>
+      <li>Practice Zone : <span>30</span></li>
+      <li>Digital Resources : <span>20</span></li>
+      <li>Life Lessons : <span>25</span></li>
+    </ul>
+</div>
+    <hr>
+    <h3>User Analytics</h3>
+    <canvas id="profileUserChart"></canvas>
+  </div>
+</div>
+
+
+  <!-- Top Section: Slider + Profile -->
+  <div class="top-section">
+    <div class="slider-container">
+      <div class="slides">
+        <img src="https://picsum.photos/id/1018/1000/400" alt="slide1">
+        <img src="https://picsum.photos/id/1015/1000/400" alt="slide2">
+        <img src="https://picsum.photos/id/1019/1000/400" alt="slide3">
+      </div>
+      <div class="dots">
+        <span class="dot" onclick="moveToSlide(0)"></span>
+        <span class="dot" onclick="moveToSlide(1)"></span>
+        <span class="dot" onclick="moveToSlide(2)"></span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Buttons under slider -->
+<div class="button-row">
+  <button class="main-btn">
+    <i class="fa-solid fa-book-open"></i> Resource Hub
+  </button>
+  <button class="main-btn">
+    <i class="fa-solid fa-pen-to-square"></i> Practice Zone
+  </button>
+  <button class="main-btn">
+    <i class="fa-solid fa-laptop"></i> Digital Resources
+  </button>
+   <button class="main-btn">
+    <i class="fa-solid fa-seedling"></i> Life Lessons
+  </button>
+</div>
+
+  <!-- Quick Reference -->
+  <div class = "quick-reference-wrapper ">
+  <div class="quick-reference">
+    <h3>Quick Reference</h3>
+    <div class="qr-buttons">
+      <button class="qr-btn">Study Material / Notes</button>
+      <button class="qr-btn">Standard Equations / Formulae</button>
+      <button class="qr-btn">NCERT Text Books</button>
+      <button class="qr-btn">Cambridge Books</button>
+    </div>
+  </div>
+</div>
+
+  <!-- Middle Row: Announcements + Analytics -->
+  <div class="bottom-row">
+    <div class="announcements">
+      <h3 class = "announcements-heading">Announcements</h3>
+      <div class="announcement-box">
+        No announcements yet...
+      </div>
+    </div>
+
+  <!-- Puzzles -->
+  <!-- Fun with Puzzles Section -->
+<div class="puzzle-section">
+  <h3>Fun with Puzzles</h3>
+  <div class="puzzle-icons">
+    <div class="puzzle-card" onclick="showPuzzle('dice')">
+      🎲
+      <p>Dice</p>
+    </div>
+    <div class="puzzle-card" onclick="showPuzzle('jigsaw')">
+      🧩
+      <p>Jigsaw</p>
+    </div>
+    <div class="puzzle-card" onclick="showPuzzle('puzzle')">
+      🟨
+      <p>Logic Puzzle</p>
+    </div>
+    <div class="puzzle-card" onclick="showPuzzle('maze')">
+      🌀
+      <p>Maze</p>
+    </div>
+  </div>
+</div>
